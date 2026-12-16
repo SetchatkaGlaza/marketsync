@@ -1,0 +1,36 @@
+{
+  "name": "marketsync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MarketSync: заказы Ozon, Wildberries и Яндекс Маркета в МойСклад, остатки обратно, коды Честного знака",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "seed": "tsx scripts/seed.ts",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "allowScripts": {
+    "better-sqlite3": true
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "bwip-js": "^4.11.4",
+    "motion": "^15.0.3",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

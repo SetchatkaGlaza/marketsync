@@ -1,0 +1,14 @@
+node_modules
+.next
+data
+_src_img
+*.sqlite*
+.env
+.git
+tests
+docs
+*.tsbuildinfo
+_СТАТУС.md
+KWORK_ВЫКЛАДКА.md
+AGENTS.md
+CLAUDE.md

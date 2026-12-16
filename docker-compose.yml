@@ -1,0 +1,18 @@
+services:
+  marketsync:
+    build: .
+    image: marketsync:latest
+    ports:
+      - "8080:80"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PUBLIC_URL: "http://localhost:8080"
+      DEMO_MODE: "1"            # 0 — боевой режим: без симулятора и без пароля по умолчанию
+    volumes:
+      - marketsync-data:/data
+    restart: unless-stopped
+
+volumes:
+  marketsync-data:

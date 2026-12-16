@@ -1,0 +1,73 @@
+.login {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 90px 20px 40px;
+  position: relative;
+}
+.login__top {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.login__card {
+  width: min(420px, 100%);
+  padding: 190px 32px 32px;
+  border-radius: 28px;
+  text-align: left;
+  animation: hero-pop 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.login__card h1 {
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+@keyframes hero-pop {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+}
+.login__orbit {
+  position: absolute;
+  top: 34px;
+  left: 50%;
+  width: 124px;
+  height: 124px;
+  margin-left: -62px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--brand) 35%, transparent), transparent 70%);
+  animation: spin 22s linear infinite;
+}
+.login__orbit::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed var(--border-2);
+}
+.login__orbit::after {
+  content: '';
+  position: absolute;
+  inset: 40px;
+  border-radius: 12px;
+  background: url('/icon.svg') center / contain no-repeat;
+  animation: spin 22s linear infinite reverse;
+}
+.login__orbit > span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  transform: rotate(var(--a)) translateY(-62px) rotate(calc(-1 * var(--a)));
+}
+.login__orbit > span > * {
+  display: grid;
+  animation: spin 22s linear infinite reverse;
+}
